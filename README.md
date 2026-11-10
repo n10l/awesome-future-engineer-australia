@@ -15,6 +15,7 @@
 - [Study for Free](#study-for-free)
 - [Exams & Licensing](#exams--licensing)
 - [Internships & Co-ops](#internships--co-ops)
+- [Research Programs](#research-programs)
 
 ## Study for Free
 
@@ -44,6 +45,15 @@
 - [APR.Intern](https://aprintern.org.au/) - National program placing PhD and Masters by Research students in short industry internships.
 - [Internships Guide (Engineers Australia)](https://www.engineersaustralia.org.au/business/internships) - Guidance for employers on hosting paid student internships, which are advertised to student members.
 - [Professional Year in Engineering (EEA)](https://eea.org.au/professional-year-program) - Paid; 44-week program for international graduates, including a 12-week unpaid internship at a local firm.
+
+## Research Programs
+
+- [AMSI Summer Research Scholarships](https://srs.amsi.org.au/) - $3,000 for a six-week summer project for maths-focused undergraduates at AMSI member universities.
+- [Taste of Research (UNSW Engineering)](https://www.unsw.edu.au/engineering/student-life/undergraduate-research-opportunities/taste-research) - AUD 6,000 for a 60-day project; open to second and third year students at Australian or NZ universities.
+- [UQ Summer and Winter Research Program](https://employability.uq.edu.au/summer-winter-research) - For UQ students: six-week summer projects with a $3,000 grant, or four weeks in winter for $2,000.
+- [CSIRO Next Generation Graduates Program](https://www.csiro.au/en/work-with-us/funding-programs/funding/Next-Generation-Graduates-Programs) - Cohort-based, industry-linked graduate research training in AI and other emerging technologies.
+- [CSIRO Industry PhD (iPhD)](https://www.csiro.au/en/careers/Scholarships-student-opportunities/Postgraduate-programs-and-Scholarships/industry-PhD) - Four-year PhD co-designed with an industry partner and a university, with scholarships for domestic students.
+- [AINSE Scholarships](https://www.ainse.edu.au/scholarships/) - A$5,000 Honours and Masters awards and A$9,000-a-year PhD stipends for research with ANSTO.
 
 ## Contributing
 
