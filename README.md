@@ -8,11 +8,13 @@
 
 > What engineering students in Australia need beyond the degree: free courses, chartership, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 7 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 10 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
 - [Study for Free](#study-for-free)
+- [Exams & Licensing](#exams--licensing)
+- [Internships & Co-ops](#internships--co-ops)
 
 ## Study for Free
 
@@ -21,6 +23,27 @@
 - [National Construction Code (NCC) Online](https://ncc.abcb.gov.au/) - Free online access to Australia's building code, plus handbooks, calculators and online info sessions.
 - [Pawsey Supercomputing Training](https://pawsey.org.au/supercomputing/training/) - Supercomputing, cloud and data training, with session recordings, materials and code samples online.
 - [DEA Knowledge Hub (Geoscience Australia)](https://knowledge.dea.ga.gov.au/) - Guides and Python walkthroughs for analysing Digital Earth Australia's free, open satellite imagery.
+
+## Exams & Licensing
+
+- [Chartered Credential (Engineers Australia)](https://www.engineersaustralia.org.au/credentials/chartered) - Paid; top technical credential for members with five or more years of experience, assessed on 16 elements.
+- [National Engineering Register (NER)](https://www.engineersaustralia.org.au/credentials/registration/national-engineering-register) - Paid; public register for engineers with five or more years of experience, usable for state registration.
+- [Engineers Australia Accredited Programs](https://www.engineersaustralia.org.au/publications/engineers-australia-accredited-programs) - List of accredited degrees and diplomas, recognised abroad under the Washington, Sydney and Dublin Accords.
+- [State Registration Guide (Engineers Australia)](https://www.engineersaustralia.org.au/credentials/registration/state-registration) - Which states and territories require engineers to register, with links to each regulator.
+- [Board of Professional Engineers of Queensland (BPEQ)](https://www.bpeq.qld.gov.au/) - Registers RPEQs; Queensland requires registration to provide professional engineering services.
+- [Professional Engineers Registration (Victoria)](https://www.consumer.vic.gov.au/licensing-and-registration/professional-engineers) - Registration required to provide professional engineering services in five prescribed areas in Victoria.
+- [Professional Engineer Registration (NSW)](https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/register/professional-engineers) - Registration under the Design and Building Practitioners scheme for work on class 2, 3 or 9c buildings.
+- [Building Engineering Registration (Western Australia)](https://www.wa.gov.au/government/multi-step-guides/building-engineering-registration) - Mandatory from 1 July 2027 for civil, structural, mechanical and fire engineering work on buildings.
+- [Professional Engineers Registration Scheme (ACT)](https://www.planning.act.gov.au/professionals/regulation-and-responsibilities/professional-engineers-registration-scheme) - Required since March 2025 for civil, structural, mechanical, electrical and fire safety engineers in the ACT.
+
+## Internships & Co-ops
+
+- [DSTG Summer Vacation Placement Program](https://www.dst.defence.gov.au/careers/student-opportunities/summer-vacation-placement-program) - Paid 12-week summer placements on Defence research projects for STEM undergraduates; citizens only.
+- [DSTG Industry Experience Placement Program](https://www.dst.defence.gov.au/careers/student-opportunities/industry-experience-placement-program) - Paid 12-month work-integrated learning placements on Defence research projects at Fishermans Bend.
+- [CSIRO Undergraduate Studentships](https://www.csiro.au/en/careers/Scholarships-student-opportunities/Undergraduate-Studentships) - Vacation studentships, degree placements and paid internships at Australia's national science agency.
+- [APR.Intern](https://aprintern.org.au/) - National program placing PhD and Masters by Research students in short industry internships.
+- [Internships Guide (Engineers Australia)](https://www.engineersaustralia.org.au/business/internships) - Guidance for employers on hosting paid student internships, which are advertised to student members.
+- [Professional Year in Engineering (EEA)](https://eea.org.au/professional-year-program) - Paid; 44-week program for international graduates, including a 12-week unpaid internship at a local firm.
 
 ## Contributing
 
