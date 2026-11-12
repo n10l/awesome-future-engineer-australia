@@ -8,7 +8,7 @@
 
 > What engineering students in Australia need beyond the degree: free courses, chartership, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 10 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 12 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -16,6 +16,7 @@
 - [Exams & Licensing](#exams--licensing)
 - [Internships & Co-ops](#internships--co-ops)
 - [Research Programs](#research-programs)
+- [Scholarships & Funding](#scholarships--funding)
 
 ## Study for Free
 
@@ -54,6 +55,17 @@
 - [CSIRO Next Generation Graduates Program](https://www.csiro.au/en/work-with-us/funding-programs/funding/Next-Generation-Graduates-Programs) - Cohort-based, industry-linked graduate research training in AI and other emerging technologies.
 - [CSIRO Industry PhD (iPhD)](https://www.csiro.au/en/careers/Scholarships-student-opportunities/Postgraduate-programs-and-Scholarships/industry-PhD) - Four-year PhD co-designed with an industry partner and a university, with scholarships for domestic students.
 - [AINSE Scholarships](https://www.ainse.edu.au/scholarships/) - A$5,000 Honours and Masters awards and A$9,000-a-year PhD stipends for research with ANSTO.
+
+## Scholarships & Funding
+
+- [John Monash Scholarship](https://www.johnmonash.com/scholarship/) - A$100,000 a year for up to three years of postgraduate study at a university outside Australia.
+- [Westpac Tech Futures Scholarship](https://scholars.westpac.com.au/scholarships/tech-futures-scholarship/) - Up to 35 final-year STEM students a year get $5,000 and a leadership program, at six partner universities.
+- [Defence University Sponsorship and ADFA](https://www.adfcareers.gov.au/study-and-trades/get-a-degree) - The ADF pays a salary and HELP fees for eligible degrees, including engineering, then a guaranteed career.
+- [Research Training Program (RTP)](https://www.education.gov.au/research-training-program-frequently-asked-questions-students) - Funding for domestic and international research master's and PhD students; apply through your university.
+- [New Colombo Plan Scholarship](https://www.dfat.gov.au/people-to-people/new-colombo-plan/new-colombo-plan-scholarship-program) - For Australian undergraduates: study, language training and internships in the Indo-Pacific.
+- [HECS-HELP](https://www.studyassist.gov.au/help-loans/hecs-help) - Government loan covering the student contribution for a Commonwealth supported place, repaid through tax.
+- [Student Payments (Services Australia)](https://www.servicesaustralia.gov.au/higher-education) - Youth Allowance, Austudy and other help with living costs for Australian residents at university.
+- [Australia Awards Scholarships](https://www.dfat.gov.au/people-to-people/australia-awards) - Government-funded study in Australia for students from selected developing countries.
 
 ## Contributing
 
