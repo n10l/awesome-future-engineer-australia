@@ -8,7 +8,7 @@
 
 > What engineering students in Australia need beyond the degree: free courses, chartership, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 12 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 15 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -17,6 +17,7 @@
 - [Internships & Co-ops](#internships--co-ops)
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
+- [Competitions](#competitions)
 
 ## Study for Free
 
@@ -66,6 +67,16 @@
 - [HECS-HELP](https://www.studyassist.gov.au/help-loans/hecs-help) - Government loan covering the student contribution for a Commonwealth supported place, repaid through tax.
 - [Student Payments (Services Australia)](https://www.servicesaustralia.gov.au/higher-education) - Youth Allowance, Austudy and other help with living costs for Australian residents at university.
 - [Australia Awards Scholarships](https://www.dfat.gov.au/people-to-people/australia-awards) - Government-funded study in Australia for students from selected developing countries.
+
+## Competitions
+
+- [Formula SAE-A](https://www.sme-a.org/formula-sae-a) - University teams design, build and race formula-style cars each December; most entries are now electric.
+- [Bridgestone World Solar Challenge](https://worldsolarchallenge.org/) - Solar car race across 3,000 km of outback Australia; regulations for the 2027 event are out.
+- [Warman Design and Build Competition](https://warmandesignandbuild.org.au/) - Teams in their first mechanical or mechatronics design unit build an autonomous machine; held since 1988.
+- [Australian Rover Challenge](https://adelaide.edu.au/about/events/2027/australian-rover-challenge/) - University teams run their own rovers through a simulated lunar mission; the 2027 event is in March.
+- [ICPC South Pacific](https://sppcontests.org/) - Regional round of the ICPC for university teams of three; top teams qualify for the World Finals.
+- [EWB Challenge](https://ewb.org.au/project/ewb-challenge/) - First-year design program where student teams respond to real briefs from Asia Pacific community partners.
+- [UNIHACK](https://www.unihack.net/) - 48-hour hybrid hackathon for university and TAFE students in Australia and New Zealand.
 
 ## Contributing
 
