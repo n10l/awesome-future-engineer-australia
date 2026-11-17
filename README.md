@@ -8,7 +8,7 @@
 
 > What engineering students in Australia need beyond the degree: free courses, chartership, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 15 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 17 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
