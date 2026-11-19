@@ -8,7 +8,7 @@
 
 > What engineering students in Australia need beyond the degree: free courses, chartership, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 17 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 19 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
+- [Professional Bodies](#professional-bodies)
 
 ## Study for Free
 
@@ -77,6 +78,15 @@
 - [ICPC South Pacific](https://sppcontests.org/) - Regional round of the ICPC for university teams of three; top teams qualify for the World Finals.
 - [EWB Challenge](https://ewb.org.au/project/ewb-challenge/) - First-year design program where student teams respond to real briefs from Asia Pacific community partners.
 - [UNIHACK](https://www.unihack.net/) - 48-hour hybrid hackathon for university and TAFE students in Australia and New Zealand.
+
+## Professional Bodies
+
+- [Engineers Australia](https://www.engineersaustralia.org.au/membership/student) - National engineering body; membership is free for students in accredited or recognised Australian courses.
+- [AusIMM](https://www.ausimm.com/communities/membership/) - Mining and resources institute; student membership has a $27.50 fee and lasts until you finish your degree.
+- [Australian Computer Society (ACS)](https://www.acs.org.au/join-acs.html) - Paid; professional body for ICT, with a full-time student concession of $72 a year in Australia.
+- [Professionals Australia](https://www.professionalsaustralia.org.au/membership-options) - Union for engineers, scientists and other STEM professionals; membership is free for full-time students.
+- [Society of Mobility Engineers Australasia (SMEA)](https://www.sme-a.org/membership) - Paid; automotive and mobility engineering society that runs Formula SAE-A; student membership is $65 a year.
+- [Australian Information Security Association (AISA)](https://www.aisa.org.au/membership) - Cyber security association; student membership is $50 a year, or free at partner universities and TAFEs.
 
 ## Contributing
 
