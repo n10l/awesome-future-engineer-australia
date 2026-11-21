@@ -8,7 +8,7 @@
 
 > What engineering students in Australia need beyond the degree: free courses, chartership, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 19 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 21 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -19,6 +19,7 @@
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
+- [Jobs & Careers](#jobs--careers)
 
 ## Study for Free
 
@@ -87,6 +88,15 @@
 - [Professionals Australia](https://www.professionalsaustralia.org.au/membership-options) - Union for engineers, scientists and other STEM professionals; membership is free for full-time students.
 - [Society of Mobility Engineers Australasia (SMEA)](https://www.sme-a.org/membership) - Paid; automotive and mobility engineering society that runs Formula SAE-A; student membership is $65 a year.
 - [Australian Information Security Association (AISA)](https://www.aisa.org.au/membership) - Cyber security association; student membership is $50 a year, or free at partner universities and TAFEs.
+
+## Jobs & Careers
+
+- [APS Jobs](https://www.apsjobs.gov.au/) - Official job board for Australian Public Service vacancies, graduate programs and entry-level pathways.
+- [APS Graduate Portal](https://www.apsjobs.gov.au/s/graduate-portal) - Entry point for the Australian Government Graduate Program and other federal agency graduate intakes.
+- [Defence Graduate Program: Research and Innovation Stream](https://www.dst.defence.gov.au/careers/defence-graduate-program) - 12-month DSTG program for recent STEM graduates with two rotations, then an ongoing research role.
+- [ADF Careers](https://www.adfcareers.gov.au/) - Official recruitment site for the Navy, Army and Air Force, including engineering officer roles.
+- [Prosple Australia](https://au.prosple.com/) - Job platform where Australian employers advertise graduate programs and internships.
+- [QILT](https://www.qilt.edu.au/) - Government-endorsed surveys comparing universities on student experience, graduate jobs and salaries.
 
 ## Contributing
 
