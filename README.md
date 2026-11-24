@@ -8,7 +8,7 @@
 
 > What engineering students in Australia need beyond the degree: free courses, chartership, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 22 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 24 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -20,6 +20,7 @@
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
+- [Communities & Channels](#communities--channels)
 
 ## Study for Free
 
@@ -97,6 +98,14 @@
 - [ADF Careers](https://www.adfcareers.gov.au/) - Official recruitment site for the Navy, Army and Air Force, including engineering officer roles.
 - [Prosple Australia](https://au.prosple.com/) - Job platform where Australian employers advertise graduate programs and internships.
 - [QILT](https://www.qilt.edu.au/) - Government-endorsed surveys comparing universities on student experience, graduate jobs and salaries.
+
+## Communities & Channels
+
+- [Engineers Without Borders Australia](https://ewb.org.au/) - Humanitarian engineering nonprofit with university chapters, design challenges and immersive programs.
+- [Robogals](https://robogals.org/) - Student-run organisation whose university chapters encourage young women into engineering.
+- [Engineers Australia on YouTube](https://www.youtube.com/@EngineersAustralia) - Technical talks such as the Industry Partners Series on AI, stormwater, timber buildings and energy.
+- [Student Ambassadors (Engineers Australia)](https://www.engineersaustralia.org.au/about-us/volunteering/student-ambassadors) - Volunteer role for student members who represent the profession on their university campus.
+- [SecTalks](https://www.sectalks.org/) - Non-profit security talks and capture-the-flag challenges in Sydney, Melbourne, Perth and other cities.
 
 ## Contributing
 
