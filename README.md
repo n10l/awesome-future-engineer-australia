@@ -8,7 +8,7 @@
 
 > What engineering students in Australia need beyond the degree: free courses, chartership, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 27 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 28 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
@@ -23,6 +23,7 @@
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
+- [For International Students](#for-international-students)
 
 ## Study for Free
 
@@ -108,6 +109,18 @@
 - [Engineers Australia on YouTube](https://www.youtube.com/@EngineersAustralia) - Technical talks such as the Industry Partners Series on AI, stormwater, timber buildings and energy.
 - [Student Ambassadors (Engineers Australia)](https://www.engineersaustralia.org.au/about-us/volunteering/student-ambassadors) - Volunteer role for student members who represent the profession on their university campus.
 - [SecTalks](https://www.sectalks.org/) - Non-profit security talks and capture-the-flag challenges in Sydney, Melbourne, Perth and other cities.
+
+## For International Students
+
+- [Study Australia](https://www.studyaustralia.gov.au/) - Australian Government guide to courses, scholarships, visas, living costs and work rights.
+- [Student Visa (Subclass 500)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500) - Visa for enrolled overseas students; work is capped at 48 hours a fortnight while your course is in session.
+- [Temporary Graduate Visa (Subclass 485)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485) - Post-study work visa for recent graduates aged 35 or under who held a student visa in the last 6 months.
+- [CRICOS](https://cricos.education.gov.au/) - Official register of providers and courses allowed to enrol students on Australian student visas.
+- [Migration Skills Assessment (Engineers Australia)](https://www.engineersaustralia.org.au/migrants/migration-skills-assessment) - Paid; assessment of your engineering qualifications and experience, needed before a skilled visa application.
+- [ACS Migration Skills Assessment](https://www.acs.org.au/msa.html) - Paid; skills assessment for IT, data science and cyber security occupations for skilled migration.
+- [Overseas Student Health Cover (OSHC)](https://www.studyaustralia.gov.au/en/plan-your-move/overseas-student-health-cover-oshc) - The health insurance student visa holders must keep, what it covers and the approved providers.
+- [Cost of Living Calculator](https://costofliving.studyaustralia.gov.au/) - Estimates living costs in each Australian capital city based on your housing and lifestyle choices.
+- [SkillSelect](https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect) - Where graduates lodge an expression of interest for skilled visas to live and work in Australia.
 
 ## Contributing
 
