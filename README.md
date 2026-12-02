@@ -28,6 +28,7 @@
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
 - [For International Students](#for-international-students)
+- [Related](#related)
 
 ## Study for Free
 
@@ -125,6 +126,13 @@
 - [Overseas Student Health Cover (OSHC)](https://www.studyaustralia.gov.au/en/plan-your-move/overseas-student-health-cover-oshc) - The health insurance student visa holders must keep, what it covers and the approved providers.
 - [Cost of Living Calculator](https://costofliving.studyaustralia.gov.au/) - Estimates living costs in each Australian capital city based on your housing and lifestyle choices.
 - [SkillSelect](https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect) - Where graduates lodge an expression of interest for skilled visas to live and work in Australia.
+
+## Related
+
+- [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
+- [Awesome Investing Careers](https://github.com/n10l/awesome-investing-careers#readme) - How to break into VC, private equity, hedge funds and public markets.
+- [Awesome Venture Capital](https://github.com/n10l/awesome-venture-capital#readme) - VC firms, accelerators and their application deadlines.
+- [Awesome Startup Credits](https://github.com/n10l/awesome-startup-credits#readme) - Free credits and perks for startups.
 
 ## Contributing
 
